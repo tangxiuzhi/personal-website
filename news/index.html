@@ -12,6 +12,7 @@
       content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://tangxiuzhi-content-admin.tangteng626764.chatgpt.site; object-src 'none'; base-uri 'none'; form-action 'self'"
     />
     <title>每日新闻 · 唐修治</title>
+    <script type="module" src="../js/news.js"></script>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../css/style.css" />
   </head>
@@ -37,7 +38,9 @@
             </li>
           </ul>
         </nav>
-        <a class="admin-link" href="https://tangxiuzhi-content-admin.tangteng626764.chatgpt.site/admin/index.html"
+        <a
+          class="admin-link"
+          href="https://tangxiuzhi-content-admin.tangteng626764.chatgpt.site/admin/index.html"
           ><svg viewBox="0 0 24 24" aria-hidden="true">
             <rect x="5" y="10" width="14" height="11" rx="2" />
             <path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg
@@ -51,16 +54,29 @@
         <h1>每天五分钟，看见更大的世界。</h1>
         <p>关注生活、社会、自然与人文，给重要但不喧闹的事情一点篇幅。</p>
       </section>
-      <section class="wrap content-section">
-        <div class="section-heading">
-          <h2>每日新闻选读</h2>
-          <p>每篇约五分钟</p>
-        </div>
-        <div class="empty">
-          <h3>暂无已发布的新闻选读。</h3>
-          <p>这里将收录经过核实、整理的每日新闻，带着好奇心了解生活与世界。</p>
-        </div>
-        <p class="source-note">每篇保留事件日期与原文来源，区分新闻事实和编辑判断。</p>
+      <section class="wrap content-section news-reading">
+        <p id="news-status" role="status">正在读取每日新闻…</p>
+        <article id="news-edition" hidden>
+          <h2 id="news-title" class="news-edition-title"></h2>
+          <p id="news-meta" class="muted"></p>
+          <p id="news-intro" class="article-summary"></p>
+          <div id="news-stories" class="news-stories"></div>
+        </article>
+        <section id="news-history" class="news-history" hidden>
+          <h2>往期选读</h2>
+          <ul id="news-archive" class="entries"></ul>
+        </section>
+        <noscript
+          ><p>
+            请启用 JavaScript 阅读每日新闻，或查看<a href="editions.json"
+              >完整新闻目录</a
+            >。
+          </p></noscript
+        >
+        <p class="source-note">
+          每天北京时间 8
+          点更新。每篇保留事件日期与原文来源，区分新闻事实和编辑判断。
+        </p>
       </section>
     </main>
     <footer class="site-footer">
@@ -73,7 +89,10 @@
           <a href="../articles/index.html">读文章</a
           ><a href="../games/index.html">玩游戏</a
           ><a href="../news/index.html">看新闻</a
-          ><a href="https://tangxiuzhi-content-admin.tangteng626764.chatgpt.site/admin/index.html">管理后台</a>
+          ><a
+            href="https://tangxiuzhi-content-admin.tangteng626764.chatgpt.site/admin/index.html"
+            >管理后台</a
+          >
         </div>
         <p class="footer-note">工作台使用独立授权账号登录。</p>
       </div>
