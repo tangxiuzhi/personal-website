@@ -28,3 +28,9 @@ npm test
 测试验证内容目录、中文编码、安全游戏链接和各页面导航。后台服务的源码在其独立 Sites 源码仓库中，本次工作区路径为 `/workspace/sites/personal-admin`，其中 `npm test` 覆盖密码验证、会话、来源校验、登录限流、内容发布、游戏隔离、并发冲突与退出撤销。
 
 `js/model.js` 中的 `CONTENT_SERVICE` 是公开的服务地址，不是凭证。`data/content.json` 作为初始内容种子保留，前台不再把它作为实时数据源。`.openai/hosting.json` 和 `dist/` 仅用于本地受管预览，不参与 GitHub Pages 发布。
+
+## 每日新闻同步
+
+新闻栏目通过 `news/editions.json` 展示完整日报与历史选读，稳定链接为 `news/index.html?date=YYYY-MM-DD`。作者已授权每日任务同时交付聊天正文并公开发布新闻，具体数据格式和发布、核验步骤见 `news/README.md`。日常更新只修改新闻目录，不需要后台密码或额外访问凭证。
+
+`js/news-model.js` 统一校验日期、标题、来源和历史合并规则；`scripts/publish-news.mjs` 使用现有 GitHub CLI 授权，以当前 blob SHA 保护并发更新。每次提交后必须核验 Pages 部署和线上完整内容，不能把提交成功当成网站已更新。
