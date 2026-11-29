@@ -26,12 +26,18 @@ const today = new Intl.DateTimeFormat("en-CA", {
 }).format(new Date());
 if (issue.date > today) throw new Error("不能提前发布未来日期的新闻。");
 if (args.includes("--verify")) {
-  const response = await fetch(
-    `https://tangxiuzhi.com/${NEWS_PATH}?verify=${Date.now()}`,
-    { cache: "no-store", signal: AbortSignal.timeout(25000) },
+  // curl honors the managed environment's HTTPS proxy settings.
+  const response = spawnSync(
+    "curl",
+    [
+      "--fail", "--silent", "--show-error", "--location", "--max-time", "25",
+      "--proto", "=https", "--proto-redir", "=https",
+      `https://tangxiuzhi.com/${NEWS_PATH}?verify=${Date.now()}`,
+    ],
+    { encoding: "utf8", maxBuffer: 32 * 1024 * 1024 },
   );
-  if (!response.ok) throw new Error(`线上目录读取失败：${response.status}`);
-  const feed = validateFeed(await response.json());
+  if (response.status !== 0) throw new Error(response.stderr.trim() || "线上目录读取失败。");
+  const feed = validateFeed(JSON.parse(response.stdout));
   const published = feed.editions.find((entry) => entry.date === issue.date);
   if (JSON.stringify(published) !== JSON.stringify(issue))
     throw new Error(
