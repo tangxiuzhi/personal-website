@@ -27,7 +27,7 @@ for (const path of pages) {
     assert.ok(doc.querySelector('header a[href*="admin/index.html"]'));
     assert.ok(
       doc.querySelector(
-        'nav a[href="https://yongzhou-transmission-workflow.tangteng626764.chatgpt.site/login"]',
+        'nav a[href="https://work.tangxiuzhi.com/login"]',
       ),
     );
     assert.ok(!source.includes("diary/"));
