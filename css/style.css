@@ -837,6 +837,37 @@ h2 {
 .article-body p {
   margin-bottom: 1.5em;
 }
+.article-body.manuscript {
+  white-space: normal;
+}
+.manuscript p {
+  white-space: pre-wrap;
+}
+.manuscript h2,
+.manuscript h3 {
+  margin: 2.5em 0 1em;
+  line-height: 1.5;
+  scroll-margin-top: 8rem;
+}
+.manuscript h2 { font-size: 1.5em; }
+.manuscript h3 { font-size: 1.25em; }
+.manuscript hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 2.5em 0;
+}
+.manuscript ul { padding-left: 1.5em; }
+.manuscript-toc {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1em 1.25em;
+  margin: 1.5em 0 2em;
+}
+.manuscript-toc summary { cursor: pointer; font-weight: 600; }
+.manuscript-toc nav { max-height: 60vh; overflow-y: auto; }
+.manuscript-toc nav ul { display: block; list-style: none; padding-left: 0; }
+.manuscript-toc nav a { padding: 0.25em 0; font-size: 1em; }
+.manuscript-toc .toc-chapter { padding-left: 1em; }
 .admin-section {
   padding-bottom: 75px;
 }

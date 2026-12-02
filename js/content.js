@@ -7,6 +7,7 @@ import {
   emptyState,
   renderText,
 } from "./model.js";
+import { renderManuscript } from "./manuscript.js";
 const status = document.querySelector("#load-status");
 function node(tag, className, text) {
   const el = document.createElement(tag);
@@ -106,7 +107,10 @@ try {
       document.querySelector("#article-date").textContent = formatDate(
         article.publishedAt,
       );
-      renderText(document.querySelector("#article-body"), article.body);
+      const body = document.querySelector("#article-body");
+      if (article.format === "markdown" || article.body.startsWith(`# ${article.title}\n`))
+        renderManuscript(body, article.body, article.title);
+      else renderText(body, article.body);
       articleDetail.hidden = false;
     }
     if (!article) throw new Error("not-found");
