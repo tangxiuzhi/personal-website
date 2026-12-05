@@ -2,6 +2,107 @@
   "version": 1,
   "editions": [
     {
+      "date": "2026-12-05",
+      "title": "2026年12月05号新闻",
+      "publishedAt": "2026-12-05T00:00:04.130Z",
+      "readingMinutes": 5,
+      "intro": "周六，读六条：从骑手与司机参与规则协商，到搬家换工作时的医保衔接，再看看远方的冲突与两种修复自然的办法。最后留一个旧故事，它与最近的热度无关，却很适合这个周末；每条后半段是我的选读判断。",
+      "items": [
+        {
+          "title": "谈平台算法，骑手和司机也坐进了专家委员会",
+          "dateLabel": "12月2日成立｜12月3日至4日相关报道",
+          "summary": "全国总工会成立平台劳动规则和算法协商专家委员会，49名委员中包括12位网约车司机、货车司机、外卖骑手和快递员代表，委员会设网络货运、网约车、网约配送、快递四个行业小组。相关工作将聚焦派单规则、抽成比例、工作时长等议题，劳动者代表承担收集意见、参与协商和监督落实等职责，具体改变还要看后续协议与执行。",
+          "why": "这条消息值得关注，因为一套看似藏在手机里的规则，会变成一个人每天跑多远、休息多久、收入怎样计算。让直接受影响的人参与，只是走出第一步；后续更有分量的证据，是劳动者能否看懂规则、提出异议，并得到可追踪的回应。",
+          "sources": [
+            {
+              "title": "广东省总工会：委员会成立与职责",
+              "url": "https://www.gdftu.org.cn/xwzx/ghyw/content/post_1345696.html"
+            },
+            {
+              "title": "澎湃号：劳动者代表与职责",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34613333"
+            }
+          ]
+        },
+        {
+          "title": "换城市参保，可以先接上新医保，再暂停原关系",
+          "dateLabel": "12月1日新华社报道｜本周实用信息选读",
+          "summary": "新华社从国家医保局获悉，全国已实现医保参保关系衔接“先参后停”，异地就业、升学等需要切换参保关系的人，可以办理新参保后再暂停原参保关系。国家医保服务平台App及微信、支付宝相关小程序已上线这一功能，报道时已有15.2万人办理；这里说的是参保关系衔接，个人待遇与缴费安排仍需核对当地规定。",
+          "why": "它解决的是生活流动中的一个小而实际的难题：换工作、搬家或去外地上学时，怎样少一点来回办理的折腾。若你正好需要切换，值得先在官方平台确认新参保状态、办理结果和待遇起算时间，把这些信息留好，比只记住一个便利措施的名称更有用。",
+          "sources": [
+            {
+              "title": "新华社：医保关系“先参后停”",
+              "url": "https://www2.xinhuanet.com/politics/20261201/5e49688e806d46bb9018e07fab67239e/c.html"
+            }
+          ]
+        },
+        {
+          "title": "印尼巴布亚多地动乱，警方通报至少62人死亡",
+          "dateLabel": "12月4日通报｜动乱自12月1日起发生",
+          "summary": "据印尼警方12月4日通报，巴布亚地区本周动乱已造成至少62人死亡、逾1.1万名居民撤离或避难；这些数字来自警方，具体事件仍需持续调查核实。路透社报道，人权组织呼吁当局缓和冲突、保护人权，印尼政府也表示将协助遇难者遗体运返。",
+          "why": "读这类消息，首先值得关心的是不同社群的平民能否安全离开、获得安置，伤者能否得到救治。对事态起因、责任与传播中的说法，需要把官方通报、独立调查和未经证实的消息分开，避免让整个族群替个别人的行为背负指责。",
+          "sources": [
+            {
+              "title": "路透社报道（GMA转载）",
+              "url": "https://www.gmanetwork.com/news/topstories/world/1011714/at-least-62-killed-in-indonesia-s-papua-riots-since-tuesday-police-say/story/?just_in="
+            },
+            {
+              "title": "安塔拉通讯社：伤亡与安置通报",
+              "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
+            }
+          ]
+        },
+        {
+          "title": "洛杉矶附近，一座跨十车道的桥留给野生动物",
+          "dateLabel": "12月2日正式开放｜12月3日至4日报道",
+          "summary": "美国加州Wallis Annenberg野生动物通道正式开放，跨越101号公路的十条车道，把被高速公路切断的栖息地重新连接起来。项目方希望美洲狮、郊狼、鹿等动物能够更安全地移动、寻找配偶，后续还需要监测使用情况和生态效果。",
+          "why": "有趣的是，基础设施也可以为另一群“使用者”设计：动物需要连续的生活空间，司机也希望减少突然遇到野生动物的风险。桥修好是一个清楚的新进展，种群交流能改善多少则要交给更长时间的观察；设计时给自然留出的路，值得认真看一眼。",
+          "sources": [
+            {
+              "title": "项目官方网站：开放日期与栖息地连接",
+              "url": "https://101wildlifecrossing.org/"
+            },
+            {
+              "title": "加州政府：通道开放说明",
+              "url": "https://www.gov.ca.gov/2026/12/03/california-opens-worlds-largest-wildlife-crossing-delivering-on-governor-newsoms-promise-to-build-more-faster/"
+            }
+          ]
+        },
+        {
+          "title": "几十年前种下的树，如今成了小鸟更好的家",
+          "dateLabel": "12月3日研究介绍｜植树始于20世纪80年代至90年代初",
+          "summary": "谢菲尔德大学等机构介绍，新西兰Tiritiri Matangi岛的长期研究发现，在更高、更密的上层树冠下，受威胁的hihi鸟孵化成功率更高、成功离巢的雏鸟更多。研究结合早年约28万株树木的社区种植记录、当代植被调查和长期繁殖资料，显示最初植树之后的自然更新，对今天形成的森林结构十分重要。",
+          "why": "我选它，是因为恢复自然的成绩可以往几十年后看：树木长成什么结构、动物能否繁殖，都比一次植树活动结束时的合影更能说明问题。这是特定岛屿和物种的研究，却提供了一个很实在的观察角度：为生态恢复保留时间，持续照看，也持续记录。",
+          "sources": [
+            {
+              "title": "谢菲尔德大学研究介绍",
+              "url": "https://sheffield.ac.uk/news/endangered-birds-thrive-nature-boosts-decades-long-new-zealand-reforestation-project"
+            },
+            {
+              "title": "研究机构存档：论文摘要",
+              "url": "https://eprints.whiterose.ac.uk/id/eprint/248539/"
+            }
+          ]
+        },
+        {
+          "title": "最后读个慢故事：公园里没人看守的书柜",
+          "dateLabel": "延伸选读｜原报道9月16日，12月4日图文回顾；首个书柜2024年6月23日开放",
+          "summary": "印度两位朋友Heet Doshi和Om Thakkar在艾哈迈达巴德、瓦多达拉的公园布置免费迷你图书馆，以“拿一本、留一本”的方式运行，9月原报道记录了13处书柜。记者采访中，创办者讲到陌生人自发整理书架、居民把一度空掉的书柜重新填满；这是已持续数年的社区尝试，今天不把它算作新近开办。",
+          "why": "这个故事留下的乐趣，是偶然遇见一本自己没有搜索过的书，也看见一个公共小空间怎样被共同照料。周末可以顺手看看身边是否有图书馆交换架、社区书柜，或向朋友借一本他喜欢的书，让下一次阅读有一点计划之外的来处。",
+          "sources": [
+            {
+              "title": "The Better India：原始采访",
+              "url": "https://thebetterindia.com/young-achievers/ahmedabad-free-public-park-libraries-heet-doshi-om-thakkar-reading-movement-gujarat-replicable-in-cities-12541098"
+            },
+            {
+              "title": "The Better India：12月4日图文回顾",
+              "url": "https://thebetterindia.com/web-stories/young-achievers/ahmedabad-free-public-libraries-your-reading-circle-heet-doshi-om-thakkar-gujarat-12863608"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "title": "2026年12月04号新闻",
       "publishedAt": "2026-12-04T00:37:53.713Z",
