@@ -135,7 +135,9 @@ try {
     } else {
       const frame = node("iframe");
       frame.title = game.title;
-      frame.src = safeGameURL(game.url);
+      const gameURL = new URL(safeGameURL(game.url));
+      if (game.updatedAt) gameURL.searchParams.set("v", game.updatedAt);
+      frame.src = gameURL.href;
       frame.setAttribute(
         "sandbox",
         "allow-scripts allow-pointer-lock allow-downloads",
