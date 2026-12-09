@@ -8,6 +8,7 @@ import {
   renderText,
 } from "./model.js";
 import { renderManuscript } from "./manuscript.js";
+import { bindGameSave } from "./game-save.js";
 const status = document.querySelector("#load-status");
 function node(tag, className, text) {
   const el = document.createElement(tag);
@@ -143,6 +144,7 @@ try {
         "allow-scripts allow-pointer-lock allow-downloads",
       );
       frame.allow = "fullscreen";
+      if (game.id === "under-river-ferry") bindGameSave(frame, game);
       player.append(frame);
       const full = document.querySelector("#fullscreen");
       full.hidden = !player.requestFullscreen;
