@@ -118,16 +118,26 @@ try {
   }
   const player = document.querySelector("#game-player");
   if (player) {
-    const game = content.games.find(
-      (item) => item.id === new URLSearchParams(location.search).get("id"),
-    );
+    const params = new URLSearchParams(location.search);
+    const game = content.games.find((item) => item.id === params.get("id"));
     if (!game) {
       status.textContent = "这个游戏不存在或已下架。";
       throw new Error("not-found");
     }
     document.title = `${game.title} · 唐修治`;
     document.querySelector("#game-title").textContent = game.title;
-    if (!isLocalGame(game)) {
+    if (game.id === "under-river-ferry" && params.get("edition") !== "classic") {
+      const latest = node("a", "button primary", "试玩 v28");
+      latest.href = "under-river-ferry/v28/index.html";
+      const classic = node("a", "button secondary", "经典网页版本");
+      classic.href = "play.html?id=under-river-ferry&edition=classic";
+      const actions = node("div", "hero-actions");
+      actions.append(latest, classic);
+      player.append(
+        node("p", "", "v28 是 Godot 网页版，进度与经典网页版独立保存。"),
+        actions,
+      );
+    } else if (!isLocalGame(game)) {
       const link = node("a", "button primary", "在新窗口打开游戏");
       link.href = safeGameURL(game.url);
       link.target = "_blank";

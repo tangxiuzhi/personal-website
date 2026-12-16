@@ -10,6 +10,7 @@ async function render(path, catalog, search = "", fail = false) {
     { url: "https://tangxiuzhi.com/" + path + search },
   );
   globalThis.document = dom.window.document;
+  globalThis.window = dom.window;
   globalThis.location = dom.window.location;
   globalThis.fetch = async (url) => {
     assert.equal(url, CONTENT_SERVICE + "/api/content");
@@ -52,6 +53,26 @@ test("uploaded game opens the backend file in a sandboxed player", async () => {
   );
   const frame = doc.querySelector("#game-player iframe");
   assert.equal(frame.src, CONTENT_SERVICE + "/games/uploads/game-new.html");
+  assert.ok(!frame.getAttribute("sandbox").includes("allow-same-origin"));
+});
+test("Under River Ferry offers the v28 browser build and preserves the classic player", async () => {
+  const game = {
+    id: "under-river-ferry",
+    title: "暗河摆渡",
+    summary: "月夜潜行",
+    url: "games/uploads/under-river-ferry.html",
+  };
+  const catalog = { version: 1, articles: [], games: [game] };
+  const latest = await render("games/play.html", catalog, "?id=under-river-ferry");
+  assert.equal(
+    latest.querySelector("#game-player a").href,
+    "https://tangxiuzhi.com/games/under-river-ferry/v28/index.html",
+  );
+  const classic = await render(
+    "games/play.html", catalog, "?id=under-river-ferry&edition=classic",
+  );
+  const frame = classic.querySelector("#game-player iframe");
+  assert.equal(frame.src, CONTENT_SERVICE + "/games/uploads/under-river-ferry.html");
   assert.ok(!frame.getAttribute("sandbox").includes("allow-same-origin"));
 });
 test("manuscripts retain prose safely and link the original nested contents to chapters", async () => {
