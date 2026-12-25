@@ -2,6 +2,103 @@
   "version": 1,
   "editions": [
     {
+      "date": "2026-12-25",
+      "title": "2026年12月25号新闻",
+      "publishedAt": "2026-12-25T10:41:05Z",
+      "readingMinutes": 5,
+      "intro": "今天先看节日停火开始后，哪些地方仍不平静；再从燕郊即将开通的地铁，读到悉尼不适合下水的圣诞节。最后两条，一个用古代的夜空查错，一个问植物怎么装下那么多DNA。",
+      "items": [
+        {
+          "title": "俄乌首轮节日停火开始，部分地区仍传出袭击",
+          "dateLabel": "进展：12月24日至25日",
+          "summary": "路透社24日报道，俄乌三轮节日停火中的第一轮开始，当天未见大规模攻势的报道，但双方互指对方违反停火。25日，乌克兰扎波罗热地区官员通报多人受伤；路透社未能立即独立核实相关通报。",
+          "why": "没有大规模攻势的报道，不等于前线停火处处落实。这几天值得跟进的是，临时安排能否延续，以及平民生活受到的冲击有没有实际减轻。",
+          "sources": [
+            {
+              "title": "路透社：停火首日",
+              "url": "https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/"
+            },
+            {
+              "title": "路透社：25日后续",
+              "url": "https://www.reuters.com/world/europe/several-people-injured-strikes-ukraines-zaporizhzhia-authorities-say-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "title": "京冀首条跨省地铁，明天首班车起试运营",
+          "dateLabel": "公告：12月25日；试运营：12月26日",
+          "summary": "地铁22号线从北京朝阳红庙通往平谷，途经河北三河，全长约78公里、设20站。按北京市公布的预计时间，燕郊到北京城市副中心约11分钟，到朝阳红庙约37分钟；河北段五站实行实名核验进站。",
+          "why": "对跨省通勤的人，最容易记住的是37分钟，但那不是门到门时间。小区到站能否顺畅接驳、进站要等多久，才决定每天真正省下多少时间。",
+          "sources": [
+            {
+              "title": "北京市政府门户：线路、换乘和票务",
+              "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261225_5016693.html"
+            }
+          ]
+        },
+        {
+          "title": "悉尼遇到一个湿冷、大风的夏日圣诞节",
+          "dateLabel": "预警：12月24日；实况报道：12月25日",
+          "summary": "澳大利亚气象局对东部部分沿海地区发布大风等预警。路透社25日报道，悉尼沿海当天早晨测得最高117公里时速的阵风，气象部门劝市民避开海滩；悉尼当天最高气温预计约21摄氏度。",
+          "why": "在南半球，圣诞节正值夏季，到海滩是悉尼常见的过节方式。这次真正改变行程的不是少了几度，而是海上大风和危险的涌浪。",
+          "sources": [
+            {
+              "title": "澳大利亚气象局：节日期间天气更新",
+              "url": "https://www.bom.gov.au/video/severe-weather-update-wet-and-windy-christmas-for-eastern-australia"
+            },
+            {
+              "title": "路透社：25日实况",
+              "url": "https://www.reuters.com/business/environment/australias-east-coast-battered-by-rare-christmas-day-storms-2026-12-25/"
+            }
+          ]
+        },
+        {
+          "title": "亚洲电竞赛事的监督方式要变",
+          "dateLabel": "执委会会议：12月16日；决议公布：12月24日",
+          "summary": "亚奥理事会公布，终止对亚洲电子体育联合会的认可，相关电竞赛事改由亚奥理事会电竞小组直接监督。同一份决议还批准了2027年科威特首届亚洲电子竞技与智力运动会的赛事架构。",
+          "why": "变的是谁负责监督，并非取消电竞比赛。接下来可以看赛事规程是否明确不同组织的职责，以及参赛方到哪里了解规则、处理争议。",
+          "sources": [
+            {
+              "title": "亚奥理事会：决议第12项",
+              "url": "https://oca.asia/media/attachments/memberships_subcommittee/5/Decisions_111th_OCA_EB_Meeting.pdf#page=2"
+            },
+            {
+              "title": "新华社：公布日期与背景",
+              "url": "https://www1.xinhuanet.com/20261225/49e10f21586c46ab913d6cf82693c340/c.html"
+            }
+          ]
+        },
+        {
+          "title": "用两千多年前的夜空，校对巴比伦泥板",
+          "dateLabel": "大学发布：12月23日；报道：12月24日",
+          "summary": "芝加哥大学团队用语言模型从巴比伦天文日记里提取观测，再用统计模型将其与现代计算的古代天象对照。团队称，这套办法重新找出了旧历法换算中已知的错误；天象对不上，可能是提取或翻译出错，也可能是日期换算出了问题。",
+          "why": "有趣的是让机器读完以后去哪里查证。古代日记也记物价和天气，但天象恰好能独立倒算，物价则不能；这种核查办法并不能不加区别地套给所有史料。",
+          "sources": [
+            {
+              "title": "芝加哥大学：研究方法",
+              "url": "https://news.uchicago.edu/story/looking-stars-researchers-use-ai-decipher-ancient-babylonian-astronomical-diaries"
+            },
+            {
+              "title": "Phys.org：12月24日报道",
+              "url": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html"
+            }
+          ]
+        },
+        {
+          "title": "槲寄生个头不大，基因组却大到破纪录",
+          "dateLabel": "发布：12月23日",
+          "summary": "英国邱园宣布，欧洲槲寄生以约940亿个DNA碱基获得吉尼斯纪录：这是迄今已完成染色体尺度组装的最大基因组。按邱园的说法，一个细胞里的DNA摊开约有60米长，其蛋白质编码基因数量却只有人类的约1.5倍。",
+          "why": "“已组装的最大”不等于自然界里没有更大的，DNA多也不等于蛋白质编码基因按同样比例增多。想象一下：一棵寄住在树枝上的小植物，怎样把几十米长的分子收进一个不到半毫米的细胞？",
+          "sources": [
+            {
+              "title": "英国皇家植物园邱园：原始说明",
+              "url": "https://www.kew.org/about-us/press-media/press-releases/mistletoe"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "title": "2026年12月24号新闻",
       "publishedAt": "2026-12-24T00:27:45Z",
